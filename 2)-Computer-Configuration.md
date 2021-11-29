@@ -20,4 +20,4 @@ Here I gona explain de hardware requirements for PC or Server, and some tips:
 ![](https://github.com/MajestadESP/oc_quarry/blob/main/Pictures/gitwiki2.PNG)
 
 
-Also you can use a Rack and server computer and a terminal server to control remotly from other dimension or distance
+Also you can use a Rack and server computer and a terminal server to control remotly.
