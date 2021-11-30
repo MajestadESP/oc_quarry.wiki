@@ -24,7 +24,7 @@ this will be a little expensive.
 # Software
 *OpenOS
 
-#Examples
+# Examples
 
 ![](https://github.com/MajestadESP/oc_quarry/blob/main/Pictures/gitwiki3.PNG)
 ***
