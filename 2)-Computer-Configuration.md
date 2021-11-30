@@ -13,11 +13,12 @@ Here I gona explain de hardware requirements for PC or Server, and some tips:
 ## Sofware Requisites:
 * OpenOS installed.
 
-***
+# Examples
+
 ![](https://github.com/MajestadESP/oc_quarry/blob/main/Pictures/gitwiki1.PNG)
-
 ***
-![](https://github.com/MajestadESP/oc_quarry/blob/main/Pictures/gitwiki2.PNG)
 
+![](https://github.com/MajestadESP/oc_quarry/blob/main/Pictures/gitwiki2.PNG)
+***
 
 Also you can use a Rack and server computer and a terminal server to control remotly.
