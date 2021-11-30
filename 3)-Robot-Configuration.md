@@ -22,7 +22,7 @@ this will be a little expensive.
 * Battery Upgrade any tier
 
 # Software
-*OpenOS
+* OpenOS
 
 # Examples
 
