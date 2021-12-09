@@ -1,8 +1,8 @@
 Here We cover the hardware and software for a functional quarrybot.
 
-## Hardware
+# Hardware
 this will be a little expensive.
-### Required:
+## Required:
 * Tier 3 case
 * Tier 3 CPU
 * Tier 1 HDD
@@ -16,7 +16,7 @@ this will be a little expensive.
 * Inventory Upgrade, much as you con put
 * Upgrade Container Tier 1
 
-### Optional:
+## Optional:
 * Solar Generator Upgrade
 * Experience Upgrade
 * Battery Upgrade any tier
